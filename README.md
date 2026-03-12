@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vehicle-Parking-Database-Management-System
  Simple PHP and Bootstrap vehicle parking management system
 
@@ -10,3 +11,6 @@
 	<li>pull these on your htdocs and type on your browser 'localhost/name'</li>
 	<li>now enter name and password and move on</li>
 </ul>
+=======
+# Shreya-Srivastava
+>>>>>>> 5d3ec0f16a21a22ee685c884429778138eb119f4
